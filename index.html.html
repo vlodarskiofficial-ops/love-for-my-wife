@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f1d">
+<title>Для самой любимой ❤️</title>
+<style>
+:root{--gold:#f4d7a1;--pink:#ffb6c8;--cream:#fff7ee}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 15%,#593044 0%,#281a2c 42%,#100e19 100%);overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.flake{position:absolute;top:-12px;color:#fff;opacity:.75;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translateY(110vh) translateX(35px) rotate(360deg)}}
+main{position:relative;z-index:1;width:min(760px,92%);margin:0 auto;padding:46px 0 60px;text-align:center}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
+h1{font-size:clamp(38px,8vw,72px);line-height:1.04;font-weight:400;margin:20px 0 14px}
+h1 span{color:var(--pink);font-style:italic}
+.subtitle{font-size:clamp(16px,3vw,20px);line-height:1.65;color:#f5e8e7;max-width:570px;margin:0 auto}
+.heart{font-size:42px;margin:24px 0;display:inline-block;animation:pulse 1.7s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+.panel{margin:26px auto 0;padding:28px 24px;border:1px solid #d9b78c66;border-radius:22px;background:#ffffff0b;backdrop-filter:blur(8px);box-shadow:0 20px 70px #0005}
+.date{font-size:13px;letter-spacing:.16em;color:var(--gold);font-family:Arial,sans-serif}
+.counter{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px 0 4px}
+.unit{min-width:82px;padding:12px 10px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff18}
+.unit b{display:block;font: bold 27px Arial,sans-serif;color:var(--pink)}
+.unit small{font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#eadbdc}
+button{margin-top:24px;border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(120deg,#f3d19b,#f2a9bf);color:#321b2a;font-weight:bold;font-size:15px;cursor:pointer;box-shadow:0 8px 28px #f2a9bf35;transition:transform .2s}
+button:hover{transform:translateY(-2px) scale(1.02)}
+.letter{display:none;text-align:left;line-height:1.85;font-size:17px;color:#fff1ed;margin-top:24px;white-space:pre-line}
+.letter.show{display:block;animation:appear .7s ease}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.signature{color:var(--pink);font-style:italic;font-size:21px}
+footer{margin-top:38px;color:#cdb9c2;font:11px Arial,sans-serif;letter-spacing:.12em}
+.spark{color:var(--gold)}
+@media(max-width:480px){main{padding-top:36px}.panel{padding:24px 16px}.unit{min-width:70px}.unit b{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main>
+  <div class="eyebrow">маленькое новогоднее чудо</div>
+  <div class="heart">❤️</div>
+  <h1>Для самой<br><span>любимой девочки</span></h1>
+  <p class="subtitle">С Новым 2027 годом, моя родная.<br>Из всех событий моей жизни самое прекрасное — это ты.</p>
+
+  <section class="panel">
+    <div class="date">НАША ИСТОРИЯ НАЧАЛАСЬ</div>
+    <h2 style="font-size:30px;font-weight:400;color:var(--gold);margin:12px 0 4px">22.11.2026</h2>
+    <div class="spark">✦ ✧ ✦</div>
+    <p style="color:#eadbdc;margin:12px 0 0">И впереди у нас ещё столько прекрасных дней.</p>
+    <div class="counter" id="counter">
+      <div class="unit"><b id="days">—</b><small>дней</small></div>
+      <div class="unit"><b id="hours">—</b><small>часов</small></div>
+      <div class="unit"><b id="minutes">—</b><small>минут</small></div>
+      <div class="unit"><b id="seconds">—</b><small>секунд</small></div>
+    </div>
+    <div style="font:11px Arial,sans-serif;color:#cdb9c2">наша семейная история — каждую секунду</div>
+    <button id="open">Открыть моё письмо 💌</button>
+    <div class="letter" id="letter">
+Моя любимая девочка!
+
+С Новым годом тебя! ❤️
+
+Я очень рад, что именно в этом году в моей жизни появилась ты. Даже не представляю, насколько скучнее и пустее были бы мои дни без тебя. Спасибо тебе за каждую улыбку, за каждое сообщение, за твою нежность и за то, что ты есть у меня.
+
+Я хочу, чтобы в новом году ты как можно чаще улыбалась, никогда не грустила и всегда чувствовала себя самой любимой девочкой на свете. А я постараюсь делать для этого всё, что в моих силах.
+
+Пусть это будет только начало нашей большой и красивой истории. Хочу встретить с тобой ещё очень много Новых годов, обнимать тебя, целовать, радовать и каждый день напоминать, как сильно я тебя люблю.
+
+С Новым годом, моя жена, моя любимая, моё счастье!
+
+<span class="signature">Навсегда твой ❤️</span>
+    </div>
+  </section>
+  <footer>СДЕЛАНО С ЛЮБОВЬЮ · ДЛЯ ТЕБЯ ОДНОЙ</footer>
+</main>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<42;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'·';f.style.left=Math.random()*100+'%';f.style.animationDuration=(7+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.fontSize=(9+Math.random()*13)+'px';snow.appendChild(f)}
+function update(){
+ const start=new Date(2026,10,22,0,0,0), now=new Date();
+ let diff=Math.max(0,now-start), sec=Math.floor(diff/1000);
+ document.getElementById('days').textContent=Math.floor(sec/86400);
+ document.getElementById('hours').textContent=Math.floor(sec%86400/3600);
+ document.getElementById('minutes').textContent=Math.floor(sec%3600/60);
+ document.getElementById('seconds').textContent=sec%60;
+}
+update();setInterval(update,1000);
+document.getElementById('open').addEventListener('click',()=>{const l=document.getElementById('letter');l.classList.toggle('show');document.getElementById('open').textContent=l.classList.contains('show')?'Закрыть письмо ❤️':'Открыть моё письмо 💌';if(l.classList.contains('show'))l.scrollIntoView({behavior:'smooth',block:'nearest'})});
+</script>
+</body>
+</html>
